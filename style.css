@@ -1,0 +1,105 @@
+/* font */
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  font-size: 14px;
+}
+/* 
+ font-family: "Roboto", sans-serif;
+ font-family: "Roboto Condensed", sans-serif;
+ font-family: "IBM Plex Sans", sans-serif;
+*/
+:root {
+  --primay: #5a189a;
+  --secound: #ff5400;
+  --hitam: #001524;
+  --abu: #adb5bd;
+  --biru: #3a0ca3;
+  --putih: #ffffff;
+}
+/* sidebar-left */
+.sidebar-left {
+  width: 280px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  font-family: "IBM Plex Sans", sans-serif;
+  padding: 5px 30px;
+  border-right: 1px solid var(--abu);
+}
+/* sl logo */
+.sidebar-left .logo {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sidebar-left .logo h3 {
+  color: var(--primay);
+  font-size: 25px;
+  font-weight: 500;
+}
+.logo i {
+  color: var(--secound);
+  font-size: 25px;
+}
+
+/* menus */
+.sidebar-left .menus {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.sidebar-left .menus .menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 4px 10px;
+  transition: 0.3s ease;
+  -webkit-transition: 0.3s ease;
+  -moz-transition: 0.3s ease;
+  -ms-transition: 0.3s ease;
+  -o-transition: 0.3s ease;
+}
+.sidebar-left .menus .menu i {
+  color: var(--biru);
+  font-size: 20px;
+}
+.sidebar-left .menus .menu a {
+  color: var(--hitam);
+}
+.sidebar-left .menus .menu:hover {
+  background-color: var(--abu);
+  cursor: pointer;
+}
+/* utility */
+.sidebar-left .utility .menu {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 4px 10px;
+  transition: 0.3s ease;
+  -webkit-transition: 0.3s ease;
+  -moz-transition: 0.3s ease;
+  -ms-transition: 0.3s ease;
+  -o-transition: 0.3s ease;
+}
+.sidebar-left .utility .menu i {
+  color: var(--biru);
+  font-size: 20px;
+}
+.sidebar-left .utility .menu a {
+  color: var(--hitam);
+}
+.sidebar-left .utility .menu:hover {
+  background-color: var(--abu);
+  cursor: pointer;
+}
