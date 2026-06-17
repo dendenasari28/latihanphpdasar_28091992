@@ -20,10 +20,15 @@
   --abu: #adb5bd;
   --biru: #3a0ca3;
   --putih: #ffffff;
+  --merah: #ff0000;
+  --hitamsedang: #394b58;
+}
+.container {
+  display: flex;
 }
 /* sidebar-left */
 .sidebar-left {
-  width: 280px;
+  width: 300px;
   height: 100vh;
   display: flex;
   flex-direction: column;
@@ -103,3 +108,93 @@
   background-color: var(--abu);
   cursor: pointer;
 }
+
+/* ******  nav Atas ***** */
+.konten-nav {
+  width: 100%;
+  padding: 10px 30px;
+}
+.nav {
+  width: 100%;
+  height: 50px;
+  border-bottom: 1px solid var(--abu);
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+}
+.nav .tombol {
+  display: flex;
+  align-items: center;
+}
+.nav .tombol i {
+  font-size: 20px;
+  color: var(--primay);
+  cursor: pointer;
+}
+.nav .icons {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.nav .icons i {
+  font-size: 18px;
+  color: var(--primay);
+}
+.nav .icons .login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.icons .login i {
+  color: var(--secound);
+}
+.login label {
+  font-size: 14px;
+  font-family: "Roboto Condensed", sans-serif;
+}
+/* nav akhir */
+
+/* konnten */
+.konten {
+  width: 100%;
+}
+
+.konten .jdl {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.konten .jdl .jdl-icon {
+  display: flex;
+  gap: 8px;
+}
+.jdl .jdl-icon i,
+label {
+  font-size: 17px;
+  font-family: "Roboto Condensed", sans-serif;
+  color: var(--hitamsedang);
+}
+
+.konten .cari {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.cari i {
+  font-size: 17px;
+  color: var(--hitamsedang);
+}
+.cari input {
+  padding: 8px;
+  width: 300px;
+  border-radius: 12px;
+  -webkit-border-radius: 12px;
+  -moz-border-radius: 12px;
+  -ms-border-radius: 12px;
+  -o-border-radius: 12px;
+  border: 1px solid var(--hitamsedang);
+}
+/* kahir konten  */
