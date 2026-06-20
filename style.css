@@ -218,7 +218,6 @@ label {
 
 .tabel table {
   width: 100%;
-  height: 60vh;
   border-collapse: collapse;
   font-family: "Roboto Condensed", sans-serif;
   overflow: scroll;
